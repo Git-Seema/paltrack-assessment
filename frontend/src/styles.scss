@@ -1,0 +1,42 @@
+/* Use the generic light theme */
+@import "devextreme/dist/css/dx.light.css";
+
+/* OR, for dark mode: */
+/* @import "devextreme/dist/css/dx.dark.css"; */
+.page-wrap {
+      min-height: calc(100vh - 150px);
+      background: #f6f7f9;
+      padding: 24px;
+      box-sizing: border-box;
+    }
+    .card {
+      margin: 0 auto;
+      max-width: 1400px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.06);
+      padding: 16px 20px 12px;
+    }
+    .card__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .card__title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+      color: #2a2d34;
+    }
+    .grid-host {
+      height: calc(100vh - 220px);
+      min-height: 480px;
+    }
+
+dx-data-grid {
+  min-height: 500px;   /* Default minimum */
+  height: 70vh;        /* Grow with viewport */
+  width: 100%;         /* Take full width of container */
+}
+
