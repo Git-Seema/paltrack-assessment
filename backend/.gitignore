@@ -1,0 +1,31 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs & misc
+logs/
+*.log
+*.ds_store
+Thumbs.db
+
+# Local secrets (don't commit)
+secrets.json
+
+# SQLite database (local dev DB)
+app.db
+*.db
+
+# Coverage / temp
+TestResults/
+*.coverage*
+*.trx
+# Visual Studio cache
+.vs/
